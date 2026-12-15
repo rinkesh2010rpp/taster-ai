@@ -83,6 +83,9 @@ class DecisionDetector(Detector):
                top answer is too cautious for your rules; pick the value
                from shadow-mode logs. None (the default) keeps the model's
                own answer and confidence
+    timeout    seconds to wait for one answer
+    title      sent as X-Title (the app name OpenRouter shows)
+    referer    sent as HTTP-Referer, if given
     max_chars  the most text per call; the screener splits longer text
     name       shown in logs and verdicts; defaults to the model
 

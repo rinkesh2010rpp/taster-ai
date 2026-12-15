@@ -56,7 +56,7 @@ def _model_name(model: Any) -> str:
 
 
 class LLMDetector(Detector):
-    """Asks a chat model the same follows / breaks / unclear question Jev gets.
+    """Asks a chat model the same follows / breaks / unclear question a decision model gets.
 
     structured  use the model's structured output (tool calling / JSON mode);
                 set False for models where that fails, to parse JSON from

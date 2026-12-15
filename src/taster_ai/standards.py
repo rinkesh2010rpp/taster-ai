@@ -1,8 +1,9 @@
 """What judges are asked, and the default standard for prompt injection.
 
 A judge gets two things: the text (an action the agent is about to take, or
-what a tool returned to it) and the check's standard. Jev and LLMDetector
-put them in the same question with the same three answers.
+what a tool returned to it) and the check's standard. DecisionDetector,
+LLMDetector and ClaudeCliDetector put them in the same question with the
+same three answers.
 """
 
 QUESTION = (

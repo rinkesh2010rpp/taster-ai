@@ -6,8 +6,8 @@ its stdin as JSON. It passes the call to the project's background service
 service's answer: nothing to stay out of the way, or a deny.
 
 It stays small on purpose: a few standard modules and nothing else from this
-package (not even json, which costs more to import than everything else
-here). If it can't get an answer it exits 1 with the reason on stderr,
+package (json, which costs more to import than everything else here, only
+when Claude Code doesn't set CLAUDE_PROJECT_DIR). If it can't get an answer it exits 1 with the reason on stderr,
 which Claude Code treats as a hook error: the call goes ahead unless the hook
 setting says `"onFailure": "block"`.
 """

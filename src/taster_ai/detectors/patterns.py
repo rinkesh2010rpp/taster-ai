@@ -7,7 +7,7 @@ reading this", requests to hide things from the user or send secrets,
 directives hidden in HTML comments, and invisible Unicode tag characters.
 
 It only judges prompt injection: it ignores the standard it is given. Use
-it in an Injection check, usually as a fallback behind Jev, never to judge
+it in an Injection check, usually as a fallback behind a model judge, never to judge
 your own standards. It is a baseline, not a replacement for a model-based
 judge: it misses paraphrased attacks, and one pattern on its own is only
 "unclear". Text inside double quotes is ignored, so an article that
