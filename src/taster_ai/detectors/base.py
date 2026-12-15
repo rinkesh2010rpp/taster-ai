@@ -29,7 +29,8 @@ class Detector(ABC):
     #: Short name, shown in logs and verdicts.
     name: str = "detector"
     #: The most text this detector takes in one call; the screener splits
-    #: longer tool results into chunks of this size. A detector whose real
+    #: longer text (a tool result, or a tool call's long arguments) into
+    #: pieces of this size. A detector whose real
     #: limit is in tokens can set this high and return an error verdict of
     #: TOO_LONG when a chunk overflows; the screener then halves it.
     max_chars: int = 8000
